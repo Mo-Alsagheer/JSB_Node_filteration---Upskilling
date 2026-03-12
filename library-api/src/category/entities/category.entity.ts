@@ -1,5 +1,5 @@
 import { Entity, PrimaryGeneratedColumn, Column, OneToMany } from 'typeorm';
-// import { Book } from '../../book/entities/book.entity'; // Will be uncommented when Book is created
+import { Book } from '../../book/entities/book.entity';
 
 @Entity()
 export class Category {
@@ -12,6 +12,6 @@ export class Category {
   @Column('text')
   description: string;
 
-  // @OneToMany(() => Book, (book) => book.category)
-  // books: Book[];
+  @OneToMany(() => Book, (book) => book.category)
+  books: Book[];
 }

@@ -3,6 +3,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { CategoryModule } from './category/category.module';
+import { BookModule } from './book/book.module';
 
 @Module({
   imports: [
@@ -17,6 +18,7 @@ import { CategoryModule } from './category/category.module';
       synchronize: true, // Auto-syncs schema, suitable for dev mode
     }),
     CategoryModule,
+    BookModule,
   ],
   controllers: [AppController],
   providers: [AppService],
